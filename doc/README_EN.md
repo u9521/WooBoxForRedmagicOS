@@ -10,6 +10,10 @@
    <p>An Xposed module for system extension adapted for RedmagicOS 9 (Android 14)</p>
 </div>
 
+> **This repository is archived and no longer maintained.**
+>
+> The project has been rewritten and moved to [MIOBox](https://github.com/u9521/MIOBox). Please use the new repository for updates and support; this repository is kept only for historical source code and old releases.
+
 ---
 
 ### Module Description
@@ -28,9 +32,9 @@ Original Developer: [CoolApk@乌堆小透明](http://www.coolapk.com/u/883441)
 
 ---
 
-### Download Links
+### Historical Downloads
 
-Repository Release (currently the only distribution channel): [releases](https://github.com/u9521/WooBoxForRedmagicOS/releases)
+Repository Release (archived versions only): [releases](https://github.com/u9521/WooBoxForRedmagicOS/releases)
 
 ~~Xposed Repository Download: [Click here for latest release](https://github.com/Xposed-Modules-Repo/wooboxforredmagicos/releases)~~
 

@@ -10,6 +10,10 @@
    <p>一个基于 RedmagicOS 9(Android 14)适配的系统拓展Xposed模块</p>
 </div>
 
+> **本仓库已归档，不再维护。**
+>
+> 项目已重写并迁移至 [MIOBox](https://github.com/u9521/MIOBox)。后续适配、功能更新与问题反馈请前往新仓库；本仓库仅保留历史源码与旧版本 Release。
+
 ---
 
 
@@ -28,9 +32,9 @@
 
 ---
 
-### 下载地址
+### 历史版本下载
 
-仓库Release下载(目前唯一发布渠道)：[releases](https://github.com/u9521/WooBoxForRedmagicOS/releases)
+仓库 Release（仅保留归档前版本）：[releases](https://github.com/u9521/WooBoxForRedmagicOS/releases)
 
 ~~Xposed仓库下载：[点击此处下载最新发行版](https://github.com/Xposed-Modules-Repo/wooboxforredmagicos/releases)~~
 
